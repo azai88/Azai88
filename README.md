@@ -21,6 +21,7 @@ Smart contract developer focused on Solidity, Foundry and blockchain security.
 - foundry-simple-storage
 - foundry-fund-me-f23
 - upcoming defi protocols
+- foundry-smart-contract-lottery
 
 ## Goal
 Build secure smart contracts and transition into Web3 development/security.
